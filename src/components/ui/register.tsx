@@ -50,6 +50,7 @@ export function SignupForm({ ...props }: React.ComponentProps<typeof Card>) {
 
     try {
       const response = await registerUser(payload)
+      console.log(response)
       storeAuthToken(response.token)
       router.push("/")
       router.refresh()
